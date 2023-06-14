@@ -101,3 +101,5 @@ Essa função tem o mesmo efeito da anterior mudando o fato de o código ser men
 7.agora falta apenas linkara função com o botão no codigo html exemplo:
 
 clique para exibir data atual
+
+link para a pg: https://maninhomarcos.github.io/caderno-js/
