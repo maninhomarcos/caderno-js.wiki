@@ -30,8 +30,8 @@ exemplo:
 
 
       
-      <button type="button"onclick="document.getElementById('demo').innerHTML = Date()">texto do botão</button>
-      <p id="demo">Texto do paragrafo</p> 
+      `<button type="button"onclick="document.getElementById('demo').innerHTML = Date()">texto do botão</button>`<br>
+      `<p id="demo">Texto do paragrafo</p>` 
       
 
 
