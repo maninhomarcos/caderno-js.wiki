@@ -21,8 +21,8 @@ exemplo:
 3. Criar um botão no html e uma paragrafo com Id especificado exemplo: 
 
     
-     `<button type="button" id="time">texto do botão</button> `
-     `<p id="demo">Texto do paragrafo</p>`
+     <button type="button" id="time">texto do botão</button> 
+     <p id="demo">Texto do paragrafo</p>
    
 
 
@@ -30,8 +30,8 @@ exemplo:
 
 
       
-      `<button type="button"onclick="document.getElementById('demo').innerHTML = Date()">texto do botão</button>`
-      `<p id="demo">Texto do paragrafo</p> `
+      <button type="button"onclick="document.getElementById('demo').innerHTML = Date()">texto do botão</button>
+      <p id="demo">Texto do paragrafo</p> 
       
 
 
@@ -42,7 +42,8 @@ criar um arquivo index.html
 
 adicionar as tgs iniciais do html ou escrever html:5 se preferir
 
-exemplo: <!DOCTYPE html>
+exemplo: 
+<!DOCTYPE html>
 
 <html lang="en">
 
