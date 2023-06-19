@@ -29,10 +29,10 @@ exemplo:
 4. Adicionar função onclick(Ao clicar) ao botão para assim que o usuário clique no botão exibir a data Exemplo:
 
 
-      <body>
-      <button type="button"onclick="document.getElementById('demo').innerHTML = Date()">texto do botão</button>
-      <p id="demo">Texto do paragrafo</p> 
-      </body>
+      
+      `<button type="button"onclick="document.getElementById('demo').innerHTML = Date()">texto do botão</button>`
+      `<p id="demo">Texto do paragrafo</p> `
+      
 
 
 
