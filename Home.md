@@ -20,10 +20,10 @@ exemplo:
 
 3. Criar um botão no html e uma paragrafo com Id especificado exemplo: 
 
-<body>
-<button type="button" id="time">texto do botão</button> 
-<p id="demo">Texto do paragrafo</p>
-</body>
+     <body>
+     <button type="button" id="time">texto do botão</button> 
+     <p id="demo">Texto do paragrafo</p>
+     </body>
 
 
 4. Adicionar função onclick(Ao clicar) ao botão para assim que o usuário clique no botão exibir a data Exemplo:
