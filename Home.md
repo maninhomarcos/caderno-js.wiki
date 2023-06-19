@@ -74,19 +74,16 @@ Criar um arquivo script.js e likar o arquivo no código html exemplo:
 
 5.criar uma função javascript exemplo:
 
-function time() {
-
-}
+`function time() {`
+`}`
 
 Nesse exemplo criamos uma função vazia a qual deve ter seu conteúdo especificado entre as chaves no código
 
 6.criar uma função que exiba a data ao clicar no botão exemplo:
 
-function time() {
-
-document.getElementById("new").innerHTML = Date();
-
-}
+`function time() {`
+`document.getElementById("new").innerHTML = Date();`
+`}`
 
 Essa função tem o mesmo efeito da anterior mudando o fato de o código ser menor e ele estar presente em um arquivo separado.
 
