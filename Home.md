@@ -58,20 +58,19 @@ exemplo:
      </html> 
 
 
-3.Criar um botão no html e uma paragrafo com Id especificado exemplo: <body>
+3.Criar um botão no html e uma paragrafo com Id especificado exemplo: 
 
-<button type="button" id="time">texto do botão</button> 
+     <button type="button" id="time">texto do botão</button> 
+     <p id="demo">Texto do paragrafo</p>
 
-<p id="demo">Texto do paragrafo</p>
 
-</body>
 
 Criar um arquivo script.js e likar o arquivo no código html exemplo:
-<body>
 
-<script src="java.js"></script>
 
-</body>
+`<script src="java.js"></script>`
+
+
 
 5.criar uma função javascript exemplo:
 
