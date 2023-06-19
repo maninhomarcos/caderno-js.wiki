@@ -21,8 +21,8 @@ exemplo:
 3. Criar um botão no html e uma paragrafo com Id especificado exemplo: 
 
     
-     <button type="button" id="time">texto do botão</button> 
-     <p id="demo">Texto do paragrafo</p>
+     `<button type="button" id="time">texto do botão</button> `
+     `<p id="demo">Texto do paragrafo</p>`
    
 
 
